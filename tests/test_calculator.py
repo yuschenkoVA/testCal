@@ -1,6 +1,5 @@
 import unittest
-from src import calculator
-
+from calculator.py import add,minus,umno,dilenie
 
 class TestCalculator(unittest.TestCase):
     def test_add(self):
@@ -12,5 +11,5 @@ class TestCalculator(unittest.TestCase):
     def test_dilenie(self):
         self.asserEqual(dilenie(6,3),2)
     def test_dilenie_zero(self):
-        self.asserRaise(test_dilenie_zero):
-            dilenie(10,0)
+       with self.asserRaises(ZeroDivisionError):
+        dilenie(10,0)
