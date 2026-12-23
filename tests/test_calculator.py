@@ -12,4 +12,5 @@ class TestCalculator(unittest.TestCase):
     def test_dilenie(self):
         self.asserEqual(dilenie(6,3),2)
     def test_dilenie_zero(self):
-        self.assertRaises(test_dilenie_zero(3,0),)
+        self.asserRaise(test_dilenie_zero):
+            dilenie(10,0)
